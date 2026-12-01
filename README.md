@@ -24,22 +24,10 @@ Just drop a file with that name into that folder and the placeholder is replaced
 
 Tip: keep photos under about 1.5 MB each (export at ~2000 px wide) so pages load quickly.
 
-## Links still to fill in
-
-Buttons and links that point to files or URLs you haven't supplied yet are marked `data-todo="true"` (or `href="#"`) in the HTML. Search the project for those.
-
-| Where | What it needs |
-| --- | --- |
-| Home | `assets/docs/resume-robotics.pdf`, `assets/docs/resume-mechanical.pdf` |
-| Footer (every page) | LinkedIn URL, GitHub URL, email address |
-| Automated Poker Dealer | Github pages URL, Github repository URL |
-| Inverted Pendulum Controller | `assets/docs/inverted-pendulum-report.pdf` |
-| FSAE Motor Mounting | `assets/docs/fsae-motor-mounting-breakdown.pdf` |
-| Beam Deflection Calculator | `assets/docs/beam-deflection-report.pdf` |
-
-The footer is repeated in each HTML file, so use find-and-replace across the folder when you update the social links.
 
 ## Other To-Dos
+- Add updated resume
+- Add links to footers
 - Go over tags for each project and update them (both on overview page and each project page)
 - Revamp home page to be more updated
 - Find missing images and get them into the repo

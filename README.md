@@ -20,7 +20,6 @@ personal-portfolio/
 
 ## To-Dos
 - Add updated resume
-- Add links to footers
 - Go over tags for each project and update them (both on overview page and each project page)
 - Revamp home page to be more updated
 - Add description for research paper

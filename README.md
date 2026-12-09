@@ -21,4 +21,3 @@ personal-portfolio/
 ## To-Dos
 - Add updated resume
 - Go over content on each page
-- Improve quality of some images

@@ -21,8 +21,6 @@ personal-portfolio/
 ## To-Dos
 - Add updated resume
 - Revamp home page to be more updated
-- Add description for research paper
 - Go over content on each page
 - Improve quality of some images
-- Change mentions of DFM in title of treasure box to CNC
 - Decide which pages to put in graveyard

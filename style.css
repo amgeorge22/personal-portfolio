@@ -92,8 +92,8 @@ a:hover { color: var(--accent); }
 /* ---------- hero ---------- */
 .hero {
   display: grid;
-  grid-template-columns: 1.4fr 1fr;
-  gap: 56px;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
   align-items: center;
   padding: 72px 0 56px;
 }
@@ -257,7 +257,7 @@ section.block { padding: 48px 0; border-top: 1px solid var(--line); }
 /* ---------- responsive ---------- */
 @media (max-width: 860px) {
   .hero { grid-template-columns: 1fr; gap: 32px; padding-top: 40px; }
-  .hero .shot { max-width: 420px; }
+  .hero .shot { max-width: 520px; width: 100%; }
   .gallery.cols-3, .gallery.cols-4 { grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 560px) {
